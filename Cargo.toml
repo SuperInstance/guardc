@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["FLUX Systems Team"]
 description = "GUARD → FLUX verified compiler"
-license = "MIT OR Apache-2.0"
+license = "MIT"
 
 [dependencies]
 flux-isa = "0.1"
